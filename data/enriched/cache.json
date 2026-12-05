@@ -6053,5 +6053,35 @@
     "real_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93Y0RhU3ZvWjhjYTZzN2xfY0h6V3A3VlVxdkVrbUpKM0NmRThZOXlOSHUtV1FnYTVhQ2dQTmY2dUsyN2VmVWJTd19ZSlRvMng3UnFZ?oc=5",
     "ai_summary": "文章标题报道未来序列公司获得数百万美金融资，致力于打造人人可拥有的AI互动游戏，但正文内容仅有标题重复，缺乏具体信息。",
     "is_promo": false
+  },
+  "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮": {
+    "real_url": "https://www.qbitai.com/2026/12/515552.html",
+    "ai_summary": "文章探讨将循环机制引入Transformer编码器的效果，并介绍用4张GPU实现8轮循环的改造方案，为模型架构优化提供新思路。",
+    "is_promo": false
+  },
+  "Claude预训练loss曲线公开！烧掉的算力远低预期": {
+    "real_url": "https://www.qbitai.com/2026/12/515539.html",
+    "ai_summary": "文章报道Anthropic公开历代Claude预训练loss曲线，显示其实际消耗算力远低于外界预期，为理解大模型训练效率提供参考。",
+    "is_promo": false
+  },
+  "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品": {
+    "real_url": "https://www.qbitai.com/2026/12/515519.html",
+    "ai_summary": "文章介绍武汉理工大学1999年一篇关于Agent的国产论文近日走红，因其内容涵盖记忆等当下AI热词，引发对早期Agent研究的关注。",
+    "is_promo": false
+  },
+  "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！": {
+    "real_url": "https://www.qbitai.com/2026/12/515507.html",
+    "ai_summary": "文章报道OpenAI宣称证伪四维光滑庞加莱猜想，并介绍其通过两条技术路线寻找四维空间反例的研究进展。",
+    "is_promo": false
+  },
+  "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑": {
+    "real_url": "https://www.qbitai.com/2026/12/515458.html",
+    "ai_summary": "文章介绍国产开源模型MiniCPM5-15B-A2.5B，称其具备奥数金牌级推理能力且可在手机上运行。",
+    "is_promo": false
+  },
+  "最新研究：失眠怕不是缺维D了": {
+    "real_url": "https://www.qbitai.com/2026/12/515422.html",
+    "ai_summary": "文章介绍最新研究发现失眠可能与维生素D缺乏有关，提示睡眠质量与维D水平存在关联。",
+    "is_promo": false
   }
 }
