@@ -6258,5 +6258,55 @@
     "real_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iR1NvSlN3VE84ai1oU2RpbkhhOF9Lcy1BZ2VMVVZHOVhvOHU1d0hCcF9OMlJFXzRQMXE0bVlsQnVVZUtod1RyRE9qUVkzWVhOeF9TTklrbEVqV0FMWi1lQw?oc=5",
     "ai_summary": "该页面仅为腾讯云开发者社区中关于Unity新收费模式的问答标题，正文内容缺失，无法获取实质信息。",
     "is_promo": false
+  },
+  "AI做3D游戏全流程：ChatGPT配TripoAI从零到可运行场景的踩坑指南": {
+    "real_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZWZTSXVPU2RHVnE5M1p1N1dSczBjMklTb3RBNG5WNkVJNHh1STNRZTRvRE5hTFJsMW5GdlFacnprWEROVmRZQkJ2UUh5UFRvWlR1YnJRVVIzMnBxbkFr?oc=5",
+    "ai_summary": "该页面标题为《AI做3D游戏全流程：ChatGPT配TripoAI从零到可运行场景的踩坑指南》，但正文仅有标题，无实质内容，无法判断其具体讲解与价值。",
+    "is_promo": false
+  },
+  "Strata部署教程与实测:开源推理引擎让12GB游戏显卡跑千亿参数模型": {
+    "real_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kLTJpQ1lNNFRCb0UwckFYdHhTSVp0UUJrM0FONzEtdElTVzFWMUJhUGhtR2x0bUJDRldBckVPYTd3RXVYd3dwLWRIWHdRcHBiOUxiSnM2Z0FPaUd2YnRDNw?oc=5",
+    "ai_summary": "该文介绍开源推理引擎 Strata 的部署教程与实测，展示其能让 12GB 显存的游戏显卡运行千亿参数模型，为低成本本地部署大模型提供参考。",
+    "is_promo": false
+  },
+  "低延迟AI语音陪伴系统：大模型本地部署与游戏状态同步实践": {
+    "real_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tQ1poQnNwMjdWdkJESU1Tc2E1LTU5aXVyTjNhc1JjSXlEY3dmQW9OWHhKU0Qzc0lmZkxkX0QtcmVFZFA4V1ZCNldtdVZZME91cUFWMElsUzlhNFE4SVZR?oc=5",
+    "ai_summary": "该文介绍低延迟AI语音陪伴系统的实现方案，重点讲解大模型本地部署与游戏状态同步的实践方法，为开发者提供技术参考。",
+    "is_promo": false
+  },
+  "不止创作，AI将如何改变我们的游戏体验": {
+    "real_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TUllHOGF1eXNPQUxBeTdGQ2xsYVRfV0MtdVJUWl9UUHVNVk9HTE9JMFJlWmdjV0V1cUtfM213WGdHR1piRmpUaUU4RHFENzQ?oc=5",
+    "ai_summary": "文章标题探讨AI在游戏创作之外对玩家游戏体验的影响，但正文仅有标题，缺乏实质内容，无法判断具体观点与价值。",
+    "is_promo": false
+  },
+  "AI游戏《遥远行星》试玩：自由对话NPC与跑商效率的两难": {
+    "real_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oVHNDMnk5ei1WTGxscm1rWjhxWG1CNjVhQk5GQTdmYW5oTW1Tb1VSQ2FKa3d6OVFqLU1SQ25ZZ2RELUFWM01nNkgzYi1jdG1uQm5Icw?oc=5",
+    "ai_summary": "文章是对AI游戏《遥远行星》的试玩体验，重点讨论NPC自由对话带来的沉浸感与跑商玩法效率之间的取舍矛盾。",
+    "is_promo": false
+  },
+  "对话超参数：从600个AI到一个“西部世界”的未来，AI原生游戏的苦与乐": {
+    "real_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tNmRaUU5LU254ZG1RMjFKaVVOblVZQWxkSEV3ZlE1MHpJSm5MelctdkxmNmkzTGRBR09HWnMwY1RCeDZTclRZQw?oc=5",
+    "ai_summary": "该文是品玩对超参数科技的对话报道，讲述其从600个AI智能体到打造“西部世界”式AI原生游戏的探索历程，分享AI原生游戏开发中的困难与乐趣。",
+    "is_promo": false
+  },
+  "腾讯、网易前员工组队，把蔡浩宇押注的AI世界成本砍下来80%": {
+    "real_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aOC1aeDFGTm90S29XdkJ5WmdwOEhkZzF2dDJGY0pBV3VJM2FUVnA0R0lCbmV3WEZpeWloaW03LXdZT3I4S3VUTTQ2ZGNrUQ?oc=5",
+    "ai_summary": "该页面仅有标题，正文缺失，标题称腾讯、网易前员工组队创业，将蔡浩宇押注的AI世界（AI生成游戏世界）成本降低80%，属36氪报道的创业公司融资/技术进展类资讯，但无正文可供核实。",
+    "is_promo": false
+  },
+  "他们在一款申遗游戏里，重新理解AI": {
+    "real_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RWW9QczZvR1c2ekVuLTVsWlpsZWVjVVdqOVd4b3dSYkgwa0NPazJjdFI0WWtHc3FjdG1aMGZQaGNiTWdSZVUyZ1RXWlJWWE5VTm9yeWZR?oc=5",
+    "ai_summary": "该网页仅提供了标题“他们在一款申遗游戏里，重新理解AI”及来源QQ News，正文内容缺失，无法判断文章主旨与价值。",
+    "is_promo": false
+  },
+  "游戏与AI的协同进化进入关键期": {
+    "real_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRa2lTN2diZ0JzVUJyOTctVTVFbjdJRTY4NjFuTFhId1pSQWxkVjk0TnFIa3JVako2b2Y2UTUtZHBsYUljMGVYOUhkWE95aDhwdTNxRQ?oc=5",
+    "ai_summary": "该文标题指出游戏与AI的协同进化进入关键期，但正文仅有标题，未提供具体内容与论证。",
+    "is_promo": false
+  },
+  "《无限暖暖》执行制作人演讲：5年团队扩张至千人，叠纸如何培养年轻策划？": {
+    "real_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtb1ZkN1dEQ05EZlJwOHpYVjJ1bi1ZRjAzVmJ1RVpfMUdRV2VialJpX1FXM3NYQVJkWW4xSVRzT096QXNNS0NyLVpTcDFIeDJUOGsyZU9n?oc=5",
+    "ai_summary": "文章报道《无限暖暖》执行制作人演讲，介绍叠纸团队五年内扩张至千人规模，并分享其培养年轻策划的经验与方法。",
+    "is_promo": false
   }
 }
