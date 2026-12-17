@@ -6318,5 +6318,10 @@
     "real_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XcGpNRGJWaDhfLURiT3dibjVHaUk5emZjQTJLR3lPeVpuNFVmNTNKNjVOSWo4MlJNdmxIZTFjWEk5S2IxdWkzSUJiQi0?oc=5",
     "ai_summary": "该文标题称某累计18亿下载的游戏大厂入局AI短剧，主打买量优势，但正文仅有标题、无实质内容，无法判断具体信息与价值。",
     "is_promo": false
+  },
+  "开发者不玩自己游戏？从数据埋点到热修复的反馈闭环建设": {
+    "real_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4bmJQZ3RpMW9udTZsUnR0akNhS092N0NzMXRTM2NpdEdTUEZVS3Y4VFA5VE56Z1BaQkt2TWo4UnNXdVJyTnVQM2FTOVA3dG1nbWJJNEh1cmFVTFFXeGo4?oc=5",
+    "ai_summary": "文章围绕游戏开发中“开发者不玩自己游戏”的问题，探讨如何通过数据埋点、玩家反馈收集到热修复的完整反馈闭环建设，以提升问题发现与修复效率。",
+    "is_promo": false
   }
 }
