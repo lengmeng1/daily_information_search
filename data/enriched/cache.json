@@ -6423,5 +6423,35 @@
     "real_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xcUhGVC0xeFlMeGVzUjg5eEZhdExrYjRya01saWV3Zk9kQzMxUkxhMGE5cnllVXRhWmM2alVDYUNRY1Azd0ZfSV82Z29kdw?oc=5",
     "ai_summary": "文章介绍马斯克推出的 AI 助手，可登录用户账号代为操作，但因其权限过大、缺乏边界感而引发隐私与安全担忧。",
     "is_promo": false
+  },
+  "4年内部生产，光子给出了AI 3D新方向的验证": {
+    "real_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jaC1lTWtsUzJ6QjVrbFFZREdFQ2JMY0lWN09xRS1FcXJrN25YUTZZNUFDdW55RFRTQ1FFV2RJYXp5QUFUQnhJM3VsbXJDOGJPbVFDVElR?oc=5",
+    "ai_summary": "文章标题称光子经过4年内部生产实践，验证了AI 3D的新方向，但正文仅有标题，未提供具体内容。",
+    "is_promo": false
+  },
+  "实测WorkBuddy“老大哥”焕新版，这才是AI时代程序员想要的工具？": {
+    "real_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yOHhDR1k4Z25FQk1NS3lwdW9oeUgySjNnMFVYSmswalp1YzJJekRkUHdCMGlWNnZyNlRVSXhpQUhJeWZIWVZPQg?oc=5",
+    "ai_summary": "该文标题为智东西对WorkBuddy焕新版的实测报道，但正文仅有标题，未提供具体内容，无法判断其实际评测结论与价值。",
+    "is_promo": false
+  },
+  "地堡资源点无法搜刮？一套通用排查流程让你不再白跑": {
+    "real_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PQjBEbkNOV0pybWtqSkFFYW91ZksyZGdqMWZiYnRlalppOGduc29jQnpuVThoUE5YaG1SSXlMU2pKQTNRZmJmZGdIbnpCRWxQZWs3MExNWEJQZnhHOE80?oc=5",
+    "ai_summary": "文章标题提出针对地堡资源点无法搜刮问题的通用排查流程，但正文仅有标题，未提供具体排查步骤或实质内容。",
+    "is_promo": false
+  },
+  "揭秘大型游戏开发困境：内耗、延期与团队管理的深层挑战": {
+    "real_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UbklSdThGTk9VTmUxSVktNUhFTXBPbzFNcDRqZ0JhMkhsNDk3VDFWWm82VldWaHRyT09CMHRmaXNsZGZ3NHBEXzdaeGVmcFpZZ1ZRYV9GbGcwUkE?oc=5",
+    "ai_summary": "该页面仅有标题，内容指向大型游戏开发中的内耗、延期与团队管理挑战，但正文缺失，无法提供实质信息。",
+    "is_promo": false
+  },
+  "印度程序员的骚操作，昨天差点炸了全球互联网": {
+    "real_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZnQ5amVCbVdRb1p4bVk3VzgteXozU0ZjSVkzR3dyaDRjcEJlSm5zS0N1eW8yUFU4RVFKNWNUVkVTMFh4M1dRR0NLUFgwdw?oc=5",
+    "ai_summary": "该网页仅包含标题，正文内容缺失，无法判断文章主旨与价值。",
+    "is_promo": false
+  },
+  "战场上的持久化经济系统？——《WarDogs》试玩体验浅析": {
+    "real_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BVDh4Xy13VmdUaEZZS012TWtWdlZwNlFBN0c3QXFlQlAtQ3RzenF3NlhVM1VWUThPZ1EwekIzbVh6UnhhbU9kSlRzQXJ1S1k?oc=5",
+    "ai_summary": "本文是机核GCORES对游戏《WarDogs》的试玩体验浅析，重点探讨其战场上的持久化经济系统设计。",
+    "is_promo": false
   }
 }
