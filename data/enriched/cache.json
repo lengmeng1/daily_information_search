@@ -6533,5 +6533,25 @@
     "real_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOWo2bGJFT3lvZ1JoczhiUkJjcE01SHhVb1RtbXJTZ0NyVHhDcUdsMkNIZUxmaGVvbUNWRDFmZlNRa1EySzVaeUxnblJLMVJic1JfdjVTa2NwTTJGRHFF?oc=5",
     "ai_summary": "该文标题指向对 HY-World 2.0 的“编译器式架构”进行解析，主题是 3D 游戏世界生成技术，但正文仅有标题、无实质内容，无法判断其具体技术细节与价值。",
     "is_promo": false
+  },
+  "AI辅助Three.js 3D小游戏开发实战：从0到1完整流程": {
+    "real_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qdFZfc3JFa0JrR3NDdGFyQjNaYVpaMzVwbHdVNkI5V2J6Ml9KVDJuS0dYeWZ6aF8tZ2lEeDlaTWZQR2hvRzlxN0JFbjlaX3VoeENsWFQ4UHhFSk5uUVRj?oc=5",
+    "ai_summary": "该页面标题为《AI辅助Three.js 3D小游戏开发实战：从0到1完整流程》，但正文仅有标题，无实质内容，无法判断其具体讲解内容与价值。",
+    "is_promo": false
+  },
+  "米哈游申请注册\"61号行动组\"等商标 指向UE5写实射击项目": {
+    "real_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55bkU1VGFDLUl2OFJmV2I1bk5CcFlkMC1WeEt3RkkwQlZqWXRxUG5QYnp2Wi1QUzhFQTlYcktlUURVOWtBSldhQ29INDBqb21zd3o2WmwyLWdOdUhTNEdGQlFEX0lSUQ?oc=5",
+    "ai_summary": "米哈游申请注册“61号行动组”等商标，指向其基于虚幻引擎5的写实射击项目，反映该公司在射击品类上的新布局。",
+    "is_promo": false
+  },
+  "新一代游戏开发方式": {
+    "real_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNmhhdHN6eEduOE5fazV1aFR2UWE0aDRUSXZTQWZNY2RPVW1Yb01LZk9SbVVUUkVGUk9JTjlBeWVGUkk2eG94bTFONlRua0hpekx5dzRaaUg3RnpjTUlDNG1fcDgzeVNFWWsyOUNQa0JlQlJxcXl5WQ?oc=5",
+    "ai_summary": "该页面仅有标题“新一代游戏开发方式”和来源标注，正文没有实质内容，无法判断其具体主张或价值。",
+    "is_promo": false
+  },
+  "Godot在几乎所有方面都超过了Unity——通过同一款独立游戏比较了这两个引擎": {
+    "real_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MbEF1YTlRakt0aGNVdXV2MU9ud05sLVJWN210M29UUmdRUlpaVncwcmpUZFA0cXVlbVRVOS15ZVh0aVlWRlVrU2ZkeXZFd3RoRXM1NFdR?oc=5",
+    "ai_summary": "文章通过同一款独立游戏对比 Godot 与 Unity 两个引擎，认为 Godot 在几乎所有方面都优于 Unity，为开发者选择引擎提供参考。",
+    "is_promo": false
   }
 }
