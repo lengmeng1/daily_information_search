@@ -6613,5 +6613,20 @@
     "real_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BWm9vWUdDckRCUmR5UElTRVRDeDk2bWJwbnM2eGEyREs0Y04xVWJUSmMyLWlFMmZGTmFaWENSRHhieE15N004TkFaOHhXVktNMll4VzdKZjdud3hDUWEwUg?oc=5",
     "ai_summary": "别再让 AI 装全能了：11.6 万 Star Agency Agents，直接把 Codex/Claude/Cursor 分成专家团队",
     "is_promo": false
+  },
+  "Node.js 入门教程，动手搭建带数据库和测试的服务器": {
+    "real_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RWDJwN1UwOXVpTER5cDcteUc0OTZOWWRrTHhHWWpyUWstNkN5WTA4QXUtWllyT25RZGMxakFQUlBuX1FlSzN3Q0RtZDk0UEVfTGY1ZzdPSHd1RHhQRk9DUENjbGxQdjdlUW1kM01RQk83OWpjZktzanczOWdzQQ?oc=5",
+    "ai_summary": "Node.js 入门教程，动手搭建带数据库和测试的服务器",
+    "is_promo": false
+  },
+  "JavaScript 入门教程，动手做一个真正能用的网页": {
+    "real_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHdlZmpzcVVGZDRSOVFaM3dYZjNzQnBMYjhFVThzUzg1S180Y2ZoQ0RPTlhJTVlmV2EwcVZuMkdpS0pZWXphRnVKS0RXTHJCQXpTRkE0Mmk2NkZwTDIyVkJxVWgyZDBqc25pUk44OWJWTkZMYjRLakY1YjZtTFdfSVJ5VFlxUEcw?oc=5",
+    "ai_summary": "JavaScript 入门教程，动手做一个真正能用的网页",
+    "is_promo": false
+  },
+  "React 入门教程，动手做一个分摊旅行开销的网页": {
+    "real_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjhQdjRxRmVURUlxT2I3VVpPYnI4bUc0Q21hUGxaZ0lwTnByWWlDVzVUWkFNQlJfWGFweUhOYXVia3N4VV83dFpoeS1pbUdyZjltUmk3TG9nLUhURDYxRE9heFZaOUlPOXJFTVF4LV9KMXZQRWx2UDBkU1dmT0hNOEtzOXJGbXc?oc=5",
+    "ai_summary": "React 入门教程，动手做一个分摊旅行开销的网页",
+    "is_promo": false
   }
 }
